@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+       http://www.springframework.org/schema/beans
+       http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- Course Bean -->
+    <bean id="c1" class="com.klu.Course">
+        <constructor-arg value="Spring Framework"/>
+        <constructor-arg value="6"/>
+    </bean>
+
+    <!-- Student Bean -->
+    <bean id="student" class="com.klu.Student">
+
+        <!-- 0: Course -->
+        <constructor-arg ref="c1"/>
+
+        <!-- 1: int -->
+        <constructor-arg value="101"/>
+
+        <!-- 2: String -->
+        <constructor-arg value="Rama"/>
+
+        <!-- 3: String -->
+        <constructor-arg value="Male"/>
+
+        <!-- 4: Integer -->
+        <constructor-arg value="22"/>
+
+        <!-- 5: Float -->
+        <constructor-arg value="89.5"/>
+
+        <!-- 6: String[] -->
+        <constructor-arg>
+            <list>
+                <value>Java</value>
+                <value>Spring</value>
+                <value>Hibernate</value>
+            </list>
+        </constructor-arg>
+
+        <!-- 7: List -->
+        <constructor-arg>
+            <list>
+                <value>Prabhas</value>
+                <value>Allu Arjun</value>
+                <value>Mahesh Babu</value>
+            </list>
+        </constructor-arg>
+
+        <!-- 8: Set -->
+        <constructor-arg>
+            <set>
+                <value>Ravi</value>
+                <value>Suresh</value>
+                <value>Naresh</value>
+            </set>
+        </constructor-arg>
+
+        <!-- 9: Map -->
+        <constructor-arg>
+            <map>
+                <entry key="Sem1" value="85"/>
+                <entry key="Sem2" value="88"/>
+                <entry key="Sem3" value="90"/>
+            </map>
+        </constructor-arg>
+
+    </bean>
+
+</beans>
